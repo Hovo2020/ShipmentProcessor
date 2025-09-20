@@ -1,0 +1,6 @@
+@MiniShipmentTracker_HostAddress = http://localhost:5255
+
+GET {{MiniShipmentTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
